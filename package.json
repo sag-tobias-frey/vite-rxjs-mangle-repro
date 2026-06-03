@@ -6,6 +6,8 @@
   "scripts": {
     "build:good": "npx vite@8.0.9 build",
     "build:bad": "npx vite@8.0.13 build",
+    "run:good": "npm run build:good && cd dist/ && npx http-server",
+    "run:bad": "npm run build:bad && cd dist/ && npx http-server",
     "verify": "node verify.mjs"
   },
   "dependencies": {
